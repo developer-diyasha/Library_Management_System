@@ -1,0 +1,245 @@
+PS C:\Users\DIYASHA BHANDARI\Desktop\library_management_system> python main.py
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 1
+Book ID: B001
+Title: Python Programming
+Author: John Smith
+Book added.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 2
+ID: B001 | Python Programming by John Smith | Available
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 3
+Title or author: Python Programming
+ID: B001 | Python Programming by John Smith | Available
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 4
+Book ID: B001
+Member ID: M001
+Member not found. Add the member first.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 5
+Book ID: B001
+This book was not issued.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 4
+Book ID: B001
+Member ID: M001
+Member not found. Add the member first.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 5
+Book ID: B001
+This book was not issued.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 7
+Member ID: M001
+Name: Diyasha
+Phone: 9064509192
+Member added.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 4
+Book ID: B001
+Member ID: M001
+Book issued. Due date: 2026-12-29.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 5
+Book ID: B001
+Book returned.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 6
+Book ID: B001
+Book deleted.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 8
+ID: M001 | Diyasha | Phone: 9064509192 | Books issued: 0
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 9
+Member ID: M001
+Member deleted.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 10
+No overdue books.
+
+===== Library Management System =====
+1. Add book
+2. View all books
+3. Search book
+4. Issue book
+5. Return book
+6. Delete book
+7. Add member
+8. View members
+9. Delete member
+10. Overdue books
+11. Exit
+Enter choice (1-11): 11
+Goodbye!
+PS C:\Users\DIYASHA BHANDARI\Desktop\library_management_system> 
