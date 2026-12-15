@@ -39,6 +39,8 @@ No external packages are needed.
    On Mac or Linux, use `python3 main.py`.
 
 The `library.db` database file is created automatically the first time you run the program.
+<img width="715" height="897" alt="image" src="https://github.com/user-attachments/assets/b1e432fc-2118-4434-9454-5ea0d7e1d0c1" />
+
 
 ## How to Use
 
